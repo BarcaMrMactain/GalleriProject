@@ -1,0 +1,180 @@
+body {
+  background-image: url(img/bg_image.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+  height: 200px;
+  text-align: center;
+}
+
+#logo {
+  max-height: 100%;
+}
+
+/* #region nav */
+nav {
+  height: 75px;
+}
+
+nav ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  text-align: center;
+  padding: 25px;
+}
+
+nav ul li {
+  display: inline;
+  padding: 0 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: rgb(229, 14, 14);
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 1px 1px 1px black;
+  transition: 0.5s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: rgb(242, 0, 255);
+  font-size: 22px;
+}
+
+nav ul li a:active {
+  color: rgb(0, 0, 255);
+}
+/* #endregion */
+
+main {
+  min-height: 800px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* #region box 1 - 7 */
+#box_1 {
+  width: 100%;
+  height: 700px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 5px solid red;
+  background-image: url(img/animal_logo.png);
+  background-size: 15%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#box_2,
+#box_3,
+#box_4,
+#box_5,
+#box_6,
+#box_7 {
+  width: 25%;
+  height: 250px;
+  border: 5px solid red;
+}
+
+#box_2 {
+  background-image: url(img/luca_1.jpg);
+  background-size: 100%;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+#box_3 {
+  background-image: url(img/luca_2.jpg);
+  background-size: 100%;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+#box_4 {
+  background-image: url(img/luca_3.jpg);
+  background-size: 100%;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+#box_5 {
+  background-image: url(img/RedPanda_1.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+#box_6 {
+  background-image: url(img/RedPanda_2.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+#box_7 {
+  background-image: url(img/RedPanda_3.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  margin: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+/* #endregion */
+
+#box_one {
+  width: 100%;
+  height: 700px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 5px solid red;
+}
+
+.float_left {
+  float: left;
+}
+
+.float_right {
+  float: right;
+}
+
+.clear {
+  clear: both;
+}
+
+.container {
+  width: 1020px;
+  margin: auto;
+}
+
+/* #region text pic */
+#text_right {
+  text-align: right;
+  width: 40%;
+  padding: 10px;
+}
+
+#text_left {
+  width: 40%;
+  padding: 10px;
+}
+
+#textPic {
+  width: 30px;
+  padding-top: 40px;
+}
+#textPic img {
+  width: 100%;
+}
+/* #endregion */
